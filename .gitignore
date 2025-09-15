@@ -1,0 +1,11 @@
+[B__pycache__/
+*.pyc
+.venv/
+.env
+
+# data
+/data/*
+!catalog_sample.parquet
+
+# dor
+
